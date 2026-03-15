@@ -1,0 +1,25 @@
+visituru/
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx (Home)
+│   ├── globals.css
+│   ├── (auth)/
+│   │   ├── login/page.tsx
+│   │   └── register/page.tsx
+│   ├── products/
+│   │   ├── page.tsx
+│   │   └── [id]/page.tsx
+│   ├── cart/page.tsx
+│   ├── checkout/page.tsx
+│   └── api/
+│       ├── chat/route.ts (Grok AI)
+│       └── whatsapp/route.ts
+├── components/
+│   ├── Navbar.tsx
+│   ├── ProductCard.tsx
+│   ├── AIChat.tsx
+│   └── WhatsAppButton.tsx
+├── lib/
+│   ├── supabase.ts
+│   └── grok.ts
+└── .env.local
